@@ -12,6 +12,12 @@
 - [Telegram](https://t.me/xo_community_dev)
 - [Author](https://t.me/ghanon_dar)
 
+### 💎Donate💎
+Donate me if you like my work and want me to support and add more features.(USE COINEX ONLY TETHER **TRC20**).
+```
+TTSQbNX13iQZzYDPoNM3kmJtncMZNFhWRY
+```
+
 ### For install
 ```
 pip install django-secux
